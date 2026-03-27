@@ -6,7 +6,7 @@ import cv2
         print(f"Camera found at index {i}")
         cap.release()
     else:
-        print(f"No camera at index {i}")"""
+        print(f"No camera at index {i}") """
 
 import sys
 import mediapipe as mp
